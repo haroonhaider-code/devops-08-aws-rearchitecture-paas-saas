@@ -29,18 +29,18 @@ DynamoDB (data)   SQS (background jobs)   SES (email, SaaS)
 - `template.yaml` — a small AWS SAM starter template (API + Lambda +
   DynamoDB table) with placeholder names.
 
+## Prerequisites
+
+- An AWS sandbox account with a billing alarm set
+- AWS SAM CLI if you want to deploy `template.yaml`
+- Project 01 read first — this is the re-architecture of that app
+
 ## Steps to reproduce in a lab
 
 1. Deploy the SAM template in a sandbox account and call the API.
 2. Move one read-only endpoint from the old app to Lambda first.
 3. Compare cost and latency with the EC2 version before moving writes.
 4. Only then migrate data, with a rollback plan back to project 01.
-
-## Prerequisites
-
-- An AWS sandbox account with a billing alarm set
-- AWS SAM CLI if you want to deploy `template.yaml`
-- Project 01 read first — this is the re-architecture of that app
 
 ## What I learned
 
